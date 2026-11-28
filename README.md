@@ -40,7 +40,12 @@ Take them, fill the blanks (`___`), and adapt them to your company.
 
 ## Part IV · Product playbooks
 
-Product hardening checklists and configuration baselines (Claude and Claude Code, Microsoft 365 Copilot, ChatGPT Enterprise, MCP gateways, custom AI apps) are added as each playbook passes review.
+| Template | What it is for | Explained in |
+|---|---|---|
+| [Claude hardening checklist](04-playbooks/claude/claude-hardening-checklist.md) | Organisation settings for Claude Team or Enterprise, in order, with owner and a done check. | Chapter 9 |
+| [Claude Code managed settings](04-playbooks/claude/managed-settings.json) | A starting policy for Claude Code on macOS and Linux; read the [notes](04-playbooks/claude/README.md) first. | Chapter 9 |
+
+Microsoft 365 Copilot, ChatGPT Enterprise, MCP gateways and custom AI apps follow as each playbook passes review.
 
 ## Part V · Running it
 
