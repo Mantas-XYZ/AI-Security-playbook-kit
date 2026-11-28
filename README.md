@@ -45,8 +45,9 @@ Take them, fill the blanks (`___`), and adapt them to your company.
 | [Claude hardening checklist](04-playbooks/claude/claude-hardening-checklist.md) | Organisation settings for Claude Team or Enterprise, in order, with owner and a done check. | Chapter 10 |
 | [Claude Code managed settings](04-playbooks/claude/managed-settings.json) | A starting policy for Claude Code on macOS and Linux; read the [notes](04-playbooks/claude/README.md) first. | Chapter 10 |
 | [Copilot readiness checklist](04-playbooks/microsoft-365-copilot/copilot-readiness-checklist.md) | What to finish before Microsoft 365 Copilot licences go out, and the pilot gates. | Chapter 11 |
+| [ChatGPT hardening checklist](04-playbooks/chatgpt/chatgpt-hardening-checklist.md) | Workspace settings for ChatGPT Business or Enterprise, with owner and done check. | Chapter 12 |
 
-ChatGPT Enterprise, MCP gateways and custom AI apps follow as each playbook passes review.
+Open-weight models, MCP gateways and custom AI apps follow as each playbook passes review.
 
 ## Part V · Running it
 
