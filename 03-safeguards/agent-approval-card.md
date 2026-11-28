@@ -24,4 +24,4 @@
 
 **To reach the next stage:** \_\_\_ weeks without incident; reviewer blocks read weekly; planted test caught on \_\_\_; nothing unsafe got through; Rule of Two checked; quotas \_\_\_; signed by the use owner and the security lead.
 
-**MCP server intake (short):** publisher and source checked · every tool description read · unneeded tools removed · version or hash recorded · two weeks in staging · data owner signed. The full checklist is in the book's Appendix A.
+**MCP server intake (short):** publisher and source checked · every tool description read · unneeded tools removed · version or hash recorded · two weeks in staging · data owner signed. The full checklist is the MCP server vetting checklist in this kit (04-playbooks/mcp-gateways).

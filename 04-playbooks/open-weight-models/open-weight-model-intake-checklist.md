@@ -6,7 +6,7 @@
 
    - What the model is for, which data it will see, who owns it.
    - Why a commercial service does not fit: data that may not go to a vendor, cost at volume, offline use or fine-tuning.
-   - **Done when** the request names one business owner and the reason.
+   - **Done when** the request names one use owner and the reason.
 
 2. **Licence** · legal
 
@@ -34,11 +34,11 @@
    - Scanned in an isolated environment with a current model scanner or a scanning repository proxy; a scan that fails or errors for any reason counts as a rejection.
    - **Done when** the scanner passed with no errors.
 
-5. **Evaluation** · requester, with business owner sign-off
+5. **Evaluation** · requester, with use owner sign-off
 
    - Acceptance criteria written by the requester before any test: for example the accuracy the task needs on a set number of real samples, and zero failures on your prompt-injection test set.
    - The exact file you will run (including its quantisation) tested against them; a guardrail model planned if the model will answer people directly.
-   - **Done when** every criterion passes and the business owner has signed off; any failure sends the request back.
+   - **Done when** every criterion passes and the use owner has signed off; any failure sends the request back.
 
 6. **Mirror and inventory** · IT
 

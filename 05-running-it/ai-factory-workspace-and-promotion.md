@@ -7,7 +7,7 @@
 **Promotion checklist.**
 
 1. Request filed through intake; cluster: A / B / C / D.
-2. Rebuilt by IT in the landing zone for that cluster, with its own identity and no maker credentials.
+2. Redeployed by IT through its pipeline into the landing zone for that cluster, with its own identity and no maker credentials; a cluster D app is rebuilt.
 3. Baseline checked against the benchmark; cluster overlay in place.
 4. Reviews done for the cluster (security, data owner, legal, steering group). Anything outside every cluster goes to the steering group as an exception.
 5. Owner, logging, budget and review date recorded in the inventory.

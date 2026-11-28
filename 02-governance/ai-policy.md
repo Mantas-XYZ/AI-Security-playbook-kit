@@ -11,7 +11,7 @@ It applies to employees, contractors and consultants.
 
 **2. Roles.**
 The AI owner is accountable for AI across the company and decides exceptions.
-Each AI use has a business owner, who is accountable for the use and its risks.
+Each AI use has a use owner in the business, who is accountable for the use and its risks.
 The AI steering group approves this policy and decides on higher-risk uses, new kinds of connections and the AI factory's rules.
 The security lead approves each connection to company systems, runs the controls and leads incident response.
 IT runs the approved tools, the inventory and the AI factory. HR runs AI literacy training.

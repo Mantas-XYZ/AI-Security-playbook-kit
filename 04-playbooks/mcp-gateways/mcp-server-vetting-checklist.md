@@ -43,7 +43,7 @@
 
    - Both sign. The server goes on the registry with where it may run, read-only first; write tools are turned on after the probation.
    - Write tools that send or delete wait for a person in the client.
-   - **Done when** the gateway or client allow list includes it.
+   - **Done when** the gateway or client allowlist includes it.
 
 7. **Re-check on change** · IT lead
 

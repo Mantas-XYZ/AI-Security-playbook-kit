@@ -83,12 +83,12 @@
     - Cluster D: an outside test.
     - **Done when** results are attached to the review.
 
-11. **Customer-facing apps (clusters C and D)** · Business owner
+11. **Customer-facing apps (clusters C and D)** · Use owner
 
     - Users told they are talking to an AI, and generated content marked.
     - A privacy notice and a retention period for what visitors type.
     - What the app may and may not promise, agreed with legal; a route to a person.
-    - A quarterly review date; for cluster D, the executive owner of AI accepts the risk and the steering group decides (with the data owner's sign-off, purpose record and test results).
+    - A quarterly review date; for cluster D, the AI owner accepts the risk and the steering group decides (with the data owner's sign-off, purpose record and test results).
     - **Done when** each item above is recorded in the inventory entry.
 
 12. **Documentation and sign-off** · Security lead and data owner
@@ -98,4 +98,4 @@
     - **Done when** security and the data owner have signed, and IT has a date to redeploy the code through its template pipeline.
 
 **Decision:** approved for pilot / approved with conditions (\_\_\_) / not approved (\_\_\_)
-**Signed:** security lead \_\_\_ · data owner \_\_\_ · business owner \_\_\_ · date \_\_\_
+**Signed:** security lead \_\_\_ · data owner \_\_\_ · use owner \_\_\_ · date \_\_\_

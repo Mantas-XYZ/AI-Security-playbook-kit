@@ -15,7 +15,7 @@ Settings, plans, prices and limits change often. Record the date of every piece 
 1. **Week 1: fix the criteria.** Write down the uses, the data classes each use needs, and the criteria below before any demo. Send every vendor the same questions.
 2. **Week 2: test the settings.** IT applies the playbook's settings in a trial organisation or workspace. The security lead tests a leaver, a blocked connector, a retention period and an audit export.
 3. **Week 3: pilot real tasks.** Ten to twenty people from the teams that asked run the same five tasks in each candidate, with test or internal data.
-4. **Week 4: score and decide.** Score each option, write the exit plan for the winner, and take both to the executive owner of AI.
+4. **Week 4: score and decide.** Score each option, write the exit plan for the winner, and take both to the AI owner.
 
 Treat every vendor the same way, including the one the company already uses.
 

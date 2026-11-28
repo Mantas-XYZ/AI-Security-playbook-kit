@@ -27,7 +27,7 @@
 | Oversharing | No site with "Everyone except external users" or an organisation-wide link holds confidential content in the latest snapshot | SharePoint admin |
 | DLP | Every Copilot DLP match from the last two weeks reviewed | Purview admin |
 | Debt | Fewer sites held back than at pilot start, none past its date | SharePoint admin |
-| Adoption | Most pilot users active each week | AI owner |
-| Sign-off | Security lead and executive owner of AI agree | Security lead |
+| Adoption | At least 60% of pilot users active each week, two to three weeks in a row | AI owner |
+| Sign-off | Security lead and AI owner agree | Security lead |
 
 Stop and roll back the pilot if a user reports seeing HR, salary or customer data they shouldn't.

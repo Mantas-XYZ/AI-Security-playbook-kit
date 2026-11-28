@@ -1,6 +1,6 @@
 # MCP gateway policy starter
 
-> From *Secure AI at Work*, Chapter 14. The rules for putting MCP servers behind a registry, the clients' own allow lists and, when you need one, a gateway. Each step has an owner, a stage and a done check. Checked against vendor documentation and the MCP specification on 28 November 2026.
+> From *Secure AI at Work*, Chapter 14. The rules for putting MCP servers behind a registry, the clients' own allowlists and, when you need one, a gateway. Each step has an owner, a stage and a done check. Checked against vendor documentation and the MCP specification on 28 November 2026.
 
 ## Scope
 
@@ -32,9 +32,9 @@ Until a gateway exists, a server that reaches company systems is approved only a
    - One entry per server: owner, source, pinning (exact version and package hash for local and community packages, or "vendor remote, watched" for a vendor's remote server), tool-list hash, tools allowed (write tools marked), data reached and data owner, approver, approval date, where it may run (production, AI factory, both), who hosts it.
    - **Done when** every server in use has an entry.
 
-2. **Set the client allow lists** · IT lead · Base
+2. **Set the client allowlists** · IT lead · Base
 
-   - In each AI product, set the allow list to the registry, with managed-only enforcement where the product offers it.
+   - In each AI product, set the allowlist to the registry, with managed-only enforcement where the product offers it.
    - Claude: connector permissions `Needs approval` for write tools, `Blocked` for tools not needed. Claude Code: `allowedMcpServers` with `allowManagedMcpServersOnly` (server-managed settings need Team or Enterprise). ChatGPT: approved custom MCP servers, republished only after review (full MCP needs Business, Enterprise or Edu). Microsoft 365: `Agent and plugin access` with external MCP servers on request. GitHub Copilot: the URL allowlist in `managed-settings.json`, with IDEs and the CLI at a version that enforces it; don't rely on the preview registry policy, which matches names only and can be bypassed by editing configuration files.
    - GitHub Copilot in the cloud enforces neither method, so cloud agents don't yet pass this check.
    - **Done when** a test user can't add an unlisted server in any client.
@@ -57,7 +57,7 @@ Until a gateway exists, a server that reaches company systems is approved only a
    - Fields: time, person, agent, server, tool, version, arguments with secrets masked, result and rule, request identifier.
    - Send to the company log store; keep as long as other security logs.
    - Alert on denied calls, new tools and calls outside normal patterns.
-   - Before the gateway, pull the AI vendors' own records every day through their APIs. They show who connected which server and roughly when it was used, not every tool call with its arguments, and local servers leave no central record.
+   - Before the gateway, pull the AI vendors' own records through their APIs at least weekly and well inside each vendor's retention, and every day where the vendor keeps 30 days or less or you alert on them. They show who connected which server and roughly when it was used, not every tool call with its arguments, and local servers leave no central record.
    - **Done when** an alert on a denied call reaches the security lead.
 
 6. **Watch for change** · IT lead · Base, with a gateway or a script

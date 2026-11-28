@@ -14,4 +14,4 @@
 
 **Then:** rotate any secret the agent could see · clear its memory · back one stage · lessons to the steering group
 
-The full playbook is in the book's Appendix A.
+The steps behind the card are in Chapter 8 of the book.

@@ -1,6 +1,6 @@
 # Day-90 AI update for the board
 
-> From *Secure AI at Work*, Chapter 18. One page, drafted by the security lead and presented by the executive owner of AI at the end of the first 90 days. From the next quarter it becomes the regular quarterly AI report.
+> From *Secure AI at Work*, Chapter 18. One page, drafted by the security lead and presented by the AI owner at the end of the first 90 days. From the next quarter it becomes the regular quarterly AI report.
 
 **Company** \_\_\_ · **Period** day 1 (\_\_\_) to day 90 (\_\_\_) · **Presented by** \_\_\_ · **Prepared by** \_\_\_
 

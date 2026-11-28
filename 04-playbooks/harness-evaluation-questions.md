@@ -6,7 +6,7 @@
 |---|---|---|---|
 | 1 | What runs without a person, and what reviews it: rules, a classifier, nothing? | Risky actions need approval or a reviewer | Pilot only, in a cloud environment |
 | 2 | Is there an operating-system sandbox, is it on by default, what does it cover? | Yes, on, shell commands at least | Cloud development environment only |
-| 3 | Can commands reach any host by default? Can you set an allow list? | Network off or allow-listed | Cloud environment, no company secrets |
+| 3 | Can commands reach any host by default? Can you set an allowlist? | Network off or allowlisted | Cloud environment, no company secrets |
 | 4 | Can IT push settings that users and projects can't override? Which plan does that need? | Yes, on your plan | Pilot only, with written rules |
 | 5 | Can the agent edit its own settings, rules or configuration files? | No | Not approved |
 | 6 | Who can add MCP servers, plugins or hooks? Can you allow only approved ones? | Admin-approved list | Extensions off |
