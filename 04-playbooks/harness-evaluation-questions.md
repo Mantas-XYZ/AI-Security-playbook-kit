@@ -1,14 +1,18 @@
 # Harness evaluation questions
 
-> From *Secure AI at Work*, Chapter 9. Ten questions to ask in intake about any coding agent or agent platform, before you compare the models behind them (draft, under review).
+> From *Secure AI at Work*, Chapter 9. Ten questions to ask in intake about any coding agent or agent platform, with the answer to look for on a laptop and the route to yes when an answer falls short.
 
-1. **Approvals.** What does the agent do without asking by default, and can a user switch off all prompts?
-2. **Sandbox.** Is there an operating-system sandbox, is it on by default, and what does it cover?
-3. **Network.** Can commands reach any host by default, and can you set an allow list?
-4. **Admin enforcement.** Can IT push settings that users and projects can't override?
-5. **Self-change.** Can the agent edit its own settings, permission rules or configuration files?
-6. **Extensions.** Who can add MCP servers, plugins or hooks, and can you allow only approved ones?
-7. **Memory.** What does it keep between sessions, and where?
-8. **Limits.** Can you cap turns, run time and spend?
-9. **Records.** What does it log, and can you send the logs to your own store?
-10. **Fixes.** Does the vendor publish security advisories, and how fast do clients update?
+| # | Question | Good answer for a laptop | If not, the route to yes |
+|---|---|---|---|
+| 1 | What runs without a person, and what reviews it: rules, a classifier, nothing? | Risky actions need approval or a reviewer | Pilot only, in a cloud environment |
+| 2 | Is there an operating-system sandbox, is it on by default, what does it cover? | Yes, on, shell commands at least | Cloud development environment only |
+| 3 | Can commands reach any host by default? Can you set an allow list? | Network off or allow-listed | Cloud environment, no company secrets |
+| 4 | Can IT push settings that users and projects can't override? Which plan does that need? | Yes, on your plan | Pilot only, with written rules |
+| 5 | Can the agent edit its own settings, rules or configuration files? | No | Not approved |
+| 6 | Who can add MCP servers, plugins or hooks? Can you allow only approved ones? | Admin-approved list | Extensions off |
+| 7 | Does the vendor train on your code or prompts? How long does it keep them, and where? | No training; retention you accept | Public or test repositories only |
+| 8 | Does it use company sign-on, and do leavers lose access? | SSO and provisioning | Named users, reviewed monthly |
+| 9 | Can you cap turns, run time and spend, including in CI runs that skip prompts? | Yes | No unattended runs |
+| 10 | What does it log, can logs reach your store, and how fast are advisories fixed? | Logs exported; updates within days | Pilot only, re-check quarterly |
+
+Owner: security lead. Evidence: vendor documentation and the hands-on test. Re-run on each major version, or every quarter.
