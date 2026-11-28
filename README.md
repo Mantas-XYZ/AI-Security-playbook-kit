@@ -1,1 +1,66 @@
-# AI-Security-playbook-kit
+# AI Security Playbook Kit
+
+Copy-and-paste templates, checklists and configuration baselines for adopting AI securely at a company of about 50 to 1,000 people.
+
+They come from the illustrated handbook **Secure AI at Work** by The AI CISO, where each one is explained in its chapter.
+Take them, fill the blanks (`___`), and adapt them to your company.
+
+## How to use it
+
+1. Find the template you need in the table below.
+2. Copy the file, or the part you need, into your own wiki, policy store or repository.
+3. Fill the blanks and delete the options that don't apply (`on / off`, `A / B / C`).
+4. Give each filled-in copy an owner and a review date.
+
+## Part I · The thinking
+
+| Template | What it is for | Explained in |
+|---|---|---|
+| [Five questions to find the AI already in use](01-thinking/find-ai-in-use.md) | Send to team leads, finance, IT, developers and vendors to build the first AI inventory. | Chapter 1 |
+| [One-page architecture check](01-thinking/architecture-check.md) | Check any AI system against the security principles before it goes live. | Chapter 2 |
+
+## Part II · Governance
+
+| Template | What it is for | Explained in |
+|---|---|---|
+| [Terms of reference for the AI steering group](02-governance/steering-group-terms-of-reference.md) | Who sits on the group, what it decides and how often it meets. | Chapter 3 |
+| [AI request form](02-governance/ai-request-form.md) | The intake form for a new AI tool, connector, agent or use case. | Chapter 4 |
+| [AI acceptable use policy](02-governance/ai-acceptable-use-policy.md) | The short policy every employee reads. | Chapter 4 |
+| [AI policy](02-governance/ai-policy.md) | The full company AI policy. | Appendix A |
+| [AI regulation check (one page)](02-governance/ai-regulation-check.md) | Which laws and frameworks apply to a use, and what each asks. | Chapter 5 |
+| [AI vendor questions](02-governance/ai-vendor-questions.md) | Questions to send to an AI vendor before you buy. | Appendix A |
+
+## Part III · Safeguards
+
+| Template | What it is for | Explained in |
+|---|---|---|
+| [Data-to-tool matrix and approval gates](03-safeguards/data-to-tool-matrix.md) | Which data classes may go into which AI tools, and the gates a tool passes to be approved. | Chapter 6 |
+| [Agent approval card](03-safeguards/agent-approval-card.md) | The one-page record for approving an agent: tools, data, autonomy, owner and kill switch. | Chapter 7 |
+| [AI incident first-hour card](03-safeguards/ai-incident-first-hour-card.md) | What to do in the first hour of an AI incident. | Chapter 8 |
+
+## Part IV · Product playbooks
+
+Product hardening checklists and configuration baselines (Claude and Claude Code, Microsoft 365 Copilot, ChatGPT Enterprise, MCP gateways, custom AI apps) are added as each playbook passes review.
+
+## Part V · Running it
+
+| Template | What it is for | Explained in |
+|---|---|---|
+| [AI factory workspace request and promotion checklist](05-running-it/ai-factory-workspace-and-promotion.md) | Request a sandboxed workspace, and take a result from the factory to production. | Chapter 14 |
+
+## Settings and product names change
+
+Product settings, plan names and defaults change often.
+Every playbook file carries the date it was checked; check the vendor's current documentation before you change a production tenant.
+
+## Independence
+
+The book and this kit are independent of every vendor they cover.
+Product names are trademarks of their owners and are used only to identify the products.
+
+## Licence
+
+- Templates and checklists (`.md`): [Creative Commons Attribution 4.0](LICENSE-CONTENT.md). Reuse and adapt them; credit *Secure AI at Work* (The AI CISO).
+- Configuration files (`.json`, `.yaml` and similar): [MIT](LICENSE).
+
+No template is legal advice. Have counsel review policies before you adopt them.
