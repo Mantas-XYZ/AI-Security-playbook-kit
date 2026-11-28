@@ -29,6 +29,8 @@ Take them, fill the blanks (`___`), and adapt them to your company.
 | [AI policy](02-governance/ai-policy.md) | The full company AI policy. | Appendix A |
 | [AI regulation check (one page)](02-governance/ai-regulation-check.md) | Which laws and frameworks apply to a use, and what each asks. | Chapter 5 |
 | [AI vendor questions](02-governance/ai-vendor-questions.md) | Questions to send to an AI vendor before you buy. | Appendix A |
+| [AI risk register](02-governance/ai-risk-register.md) | Fields, rating and starter rows for tracking AI risks. | Appendix A |
+| [AI exception request](02-governance/ai-exception-request.md) | Ask for, decide and close an exception to the AI policy. | Appendix A |
 
 ## Part III · Safeguards
 
@@ -37,6 +39,7 @@ Take them, fill the blanks (`___`), and adapt them to your company.
 | [Data-to-tool matrix and approval gates](03-safeguards/data-to-tool-matrix.md) | Which data classes may go into which AI tools, and the gates a tool passes to be approved. | Chapter 6 |
 | [Agent approval card](03-safeguards/agent-approval-card.md) | The one-page record for approving an agent: tools, data, autonomy, owner and kill switch. | Chapter 7 |
 | [AI incident first-hour card](03-safeguards/ai-incident-first-hour-card.md) | What to do in the first hour of an AI incident. | Chapter 8 |
+| [AI assistant hardening baseline](03-safeguards/ai-assistant-hardening-baseline.md) | Vendor-neutral settings for any AI assistant, with owner and a done check. | Appendix A |
 
 ## Part IV · Product playbooks
 
@@ -47,14 +50,20 @@ Take them, fill the blanks (`___`), and adapt them to your company.
 | [Claude Code managed settings](04-playbooks/claude/managed-settings.json) | A starting policy for Claude Code on macOS and Linux; read the [notes](04-playbooks/claude/README.md) first. | Chapter 10 |
 | [Copilot readiness checklist](04-playbooks/microsoft-365-copilot/copilot-readiness-checklist.md) | What to finish before Microsoft 365 Copilot licences go out, and the pilot gates. | Chapter 11 |
 | [ChatGPT hardening checklist](04-playbooks/chatgpt/chatgpt-hardening-checklist.md) | Workspace settings for ChatGPT Business or Enterprise, with owner and done check. | Chapter 12 |
-
-Open-weight models, MCP gateways and custom AI apps follow as each playbook passes review.
+| [Open-weight model intake checklist](04-playbooks/open-weight-models/open-weight-model-intake-checklist.md) | Admit an open-weight model: licence, provenance, file format, scan and evaluation. | Chapter 13 |
+| [MCP server vetting checklist](04-playbooks/mcp-gateways/mcp-server-vetting-checklist.md) | Vet an MCP server before it goes on the approved list. | Chapter 14 |
+| [MCP gateway policy starter](04-playbooks/mcp-gateways/mcp-gateway-policy-starter.md) | A starting policy for the registry, sign-in, tool filtering and logs. | Chapter 14 |
+| [Pre-launch security review](04-playbooks/custom-ai-apps/pre-launch-security-review.md) | The checks an app on a model API passes before launch. | Chapter 15 |
+| [Threat-model starter](04-playbooks/custom-ai-apps/threat-model-starter.md) | Questions to threat-model an app on a model API. | Chapter 15 |
+| [Product evaluation scorecard and exit plan](04-playbooks/comparing-options/product-evaluation-scorecard.md) | Score candidate AI products on the same criteria, and plan the exit. | Chapter 16 |
 
 ## Part V · Running it
 
 | Template | What it is for | Explained in |
 |---|---|---|
 | [AI factory workspace request and promotion checklist](05-running-it/ai-factory-workspace-and-promotion.md) | Request a sandboxed workspace, and take a result from the factory to production. | Chapter 17 |
+| [First 90 days plan tracker](05-running-it/first-90-days-plan-tracker.md) | The 90-day plan with owners, effort and gates. | Chapter 18 |
+| [Day-90 board update](05-running-it/day-90-board-update.md) | A one-page update for the board at day 90. | Chapter 18 |
 
 ## Settings and product names change
 
