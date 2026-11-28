@@ -1,6 +1,6 @@
 # MCP server vetting checklist
 
-> From *Secure AI at Work*, Chapters 7 and 14. Run this before an MCP server goes on the company registry, and again whenever its version or tool-list hash changes. Checked on 28 November 2026.
+> From *Secure AI at Work*, Chapters 7 and 15. Run this before an MCP server goes on the company registry, and again whenever its version or tool-list hash changes. Checked on 28 November 2026.
 
 **Server:** ___ **Requested by:** ___ **Use:** ___ **Date:** ___
 

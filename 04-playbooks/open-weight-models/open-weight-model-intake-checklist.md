@@ -1,6 +1,6 @@
 # Open-weight model intake checklist
 
-> From *Secure AI at Work*, Chapter 13. The checks every open-weight model passes before it enters your internal model mirror, with owner and a done check. Re-run them for every new version, every derivative (quantised, fine-tuned, merged or adapter) and every licence change. Checked against publishers' documentation on 28 November 2026.
+> From *Secure AI at Work*, Chapter 14. The checks every open-weight model passes before it enters your internal model mirror, with owner and a done check. Re-run them for every new version, every derivative (quantised, fine-tuned, merged or adapter) and every licence change. Checked against publishers' documentation on 28 November 2026.
 
 1. **Use case and owner** · requester
 

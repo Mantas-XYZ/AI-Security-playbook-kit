@@ -1,6 +1,6 @@
 # Product evaluation scorecard and exit plan
 
-From *Secure AI at Work*, chapter 16 "Comparing the options".
+From *Secure AI at Work*, chapter 17 "Comparing the options".
 Use it to compare AI products (assistants, coding agents, model platforms, open-weight models) on the same criteria, and to write the exit plan for the one you approve.
 
 Settings, plans, prices and limits change often. Record the date of every piece of evidence.

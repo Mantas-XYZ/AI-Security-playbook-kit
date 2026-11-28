@@ -1,10 +1,10 @@
 # Pre-launch security review for an app on a model API
 
-> From *Secure AI at Work*, Chapter 15. The review an internal assistant, RAG app, agent or customer chatbot passes before it leaves the AI factory and goes live. Each item has an owner and a done check. Platform settings were checked against the vendors' documentation on 28 November 2026; check them again before you rely on them.
+> From *Secure AI at Work*, Chapter 16. The review an internal assistant, RAG app, agent or customer chatbot passes before it leaves the AI factory and goes live. Each item has an owner and a done check. Platform settings were checked against the vendors' documentation on 28 November 2026; check them again before you rely on them.
 
 **App:** \_\_\_ · **Owner:** \_\_\_ · **Builder:** \_\_\_ · **Data owner(s):** \_\_\_
 **Kind of app:** internal assistant / RAG app / agent with tools / customer chatbot
-**Deployment cluster (chapter 17):** A / B / C / D · **Platform:** Claude API / OpenAI API / Amazon Bedrock / Microsoft Foundry / Google Agent Platform
+**Deployment cluster (chapter 9):** A / B / C / D · **Platform:** Claude API / OpenAI API / Amazon Bedrock / Microsoft Foundry / Google Agent Platform
 **Review date:** \_\_\_ · **Next review:** \_\_\_
 
 *Apps already live:* find them through model-vendor charges in billing and expense data, secret-scanning hits for model keys and model-service usage in your cloud accounts. Put each on an interim floor at once (own project or workspace, a spend cap, its key rotated into the vault), then run this review within 30 days for customer-facing apps and within 90 days for internal ones.

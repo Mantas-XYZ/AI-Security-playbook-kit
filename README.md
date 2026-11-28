@@ -45,23 +45,23 @@ Take them, fill the blanks (`___`), and adapt them to your company.
 
 | Template | What it is for | Explained in |
 |---|---|---|
-| [Harness evaluation questions](04-playbooks/harness-evaluation-questions.md) | Ten questions to ask about any coding agent or agent platform in intake. | Chapter 9 |
-| [Claude hardening checklist](04-playbooks/claude/claude-hardening-checklist.md) | Organisation settings for Claude Team or Enterprise, in order, with owner and a done check. | Chapter 10 |
-| [Claude Code managed settings](04-playbooks/claude/managed-settings.json) | A starting policy for Claude Code on macOS and Linux; read the [notes](04-playbooks/claude/README.md) first. | Chapter 10 |
-| [Copilot readiness checklist](04-playbooks/microsoft-365-copilot/copilot-readiness-checklist.md) | What to finish before Microsoft 365 Copilot licences go out, and the pilot gates. | Chapter 11 |
-| [ChatGPT hardening checklist](04-playbooks/chatgpt/chatgpt-hardening-checklist.md) | Workspace settings for ChatGPT Business or Enterprise, with owner and done check. | Chapter 12 |
-| [Open-weight model intake checklist](04-playbooks/open-weight-models/open-weight-model-intake-checklist.md) | Admit an open-weight model: licence, provenance, file format, scan and evaluation. | Chapter 13 |
-| [MCP server vetting checklist](04-playbooks/mcp-gateways/mcp-server-vetting-checklist.md) | Vet an MCP server before it goes on the approved list. | Chapter 14 |
-| [MCP gateway policy starter](04-playbooks/mcp-gateways/mcp-gateway-policy-starter.md) | A starting policy for the registry, sign-in, tool filtering and logs. | Chapter 14 |
-| [Pre-launch security review](04-playbooks/custom-ai-apps/pre-launch-security-review.md) | The checks an app on a model API passes before launch. | Chapter 15 |
-| [Threat-model starter](04-playbooks/custom-ai-apps/threat-model-starter.md) | Questions to threat-model an app on a model API. | Chapter 15 |
-| [Product evaluation scorecard and exit plan](04-playbooks/comparing-options/product-evaluation-scorecard.md) | Score candidate AI products on the same criteria, and plan the exit. | Chapter 16 |
+| [Harness evaluation questions](04-playbooks/harness-evaluation-questions.md) | Ten questions to ask about any coding agent or agent platform in intake. | Chapter 10 |
+| [Claude hardening checklist](04-playbooks/claude/claude-hardening-checklist.md) | Organisation settings for Claude Team or Enterprise, in order, with owner and a done check. | Chapter 11 |
+| [Claude Code managed settings](04-playbooks/claude/managed-settings.json) | A starting policy for Claude Code on macOS and Linux; read the [notes](04-playbooks/claude/README.md) first. | Chapter 11 |
+| [Copilot readiness checklist](04-playbooks/microsoft-365-copilot/copilot-readiness-checklist.md) | What to finish before Microsoft 365 Copilot licences go out, and the pilot gates. | Chapter 12 |
+| [ChatGPT hardening checklist](04-playbooks/chatgpt/chatgpt-hardening-checklist.md) | Workspace settings for ChatGPT Business or Enterprise, with owner and done check. | Chapter 13 |
+| [Open-weight model intake checklist](04-playbooks/open-weight-models/open-weight-model-intake-checklist.md) | Admit an open-weight model: licence, provenance, file format, scan and evaluation. | Chapter 14 |
+| [MCP server vetting checklist](04-playbooks/mcp-gateways/mcp-server-vetting-checklist.md) | Vet an MCP server before it goes on the approved list. | Chapter 15 |
+| [MCP gateway policy starter](04-playbooks/mcp-gateways/mcp-gateway-policy-starter.md) | A starting policy for the registry, sign-in, tool filtering and logs. | Chapter 15 |
+| [Pre-launch security review](04-playbooks/custom-ai-apps/pre-launch-security-review.md) | The checks an app on a model API passes before launch. | Chapter 16 |
+| [Threat-model starter](04-playbooks/custom-ai-apps/threat-model-starter.md) | Questions to threat-model an app on a model API. | Chapter 16 |
+| [Product evaluation scorecard and exit plan](04-playbooks/comparing-options/product-evaluation-scorecard.md) | Score candidate AI products on the same criteria, and plan the exit. | Chapter 17 |
 
 ## Part V · Running it
 
 | Template | What it is for | Explained in |
 |---|---|---|
-| [AI factory workspace request and promotion checklist](05-running-it/ai-factory-workspace-and-promotion.md) | Request a sandboxed workspace, and take a result from the factory to production. | Chapter 17 |
+| [AI factory workspace request and promotion checklist](05-running-it/ai-factory-workspace-and-promotion.md) | Request a sandboxed workspace, and take a result from the factory to production. | Chapter 9 |
 | [First 90 days plan tracker](05-running-it/first-90-days-plan-tracker.md) | The 90-day plan with owners, effort and gates. | Chapter 18 |
 | [Day-90 board update](05-running-it/day-90-board-update.md) | A one-page update for the board at day 90. | Chapter 18 |
 

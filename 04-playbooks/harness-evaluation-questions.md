@@ -1,6 +1,6 @@
 # Harness evaluation questions
 
-> From *Secure AI at Work*, Chapter 9. Ten questions to ask in intake about any coding agent or agent platform, with the answer to look for on a laptop and the route to yes when an answer falls short.
+> From *Secure AI at Work*, Chapter 10. Ten questions to ask in intake about any coding agent or agent platform, with the answer to look for on a laptop and the route to yes when an answer falls short.
 
 | # | Question | Good answer for a laptop | If not, the route to yes |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # Claude and Claude Code
 
-> From *Secure AI at Work*, Chapter 10. Checked on 28 November 2026.
+> From *Secure AI at Work*, Chapter 11. Checked on 28 November 2026.
 
 - [claude-hardening-checklist.md](claude-hardening-checklist.md): organisation settings for Claude Team or Enterprise, in order, with owner and a done check.
 - [managed-settings.json](managed-settings.json): a starting point for Claude Code managed settings on macOS and Linux.

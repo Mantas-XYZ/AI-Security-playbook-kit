@@ -1,6 +1,6 @@
 # ChatGPT hardening checklist
 
-> From *Secure AI at Work*, Chapter 12. Workspace settings for ChatGPT Business or Enterprise, in order, with owner and a done check. Checked against OpenAI's documentation on 28 November 2026.
+> From *Secure AI at Work*, Chapter 13. Workspace settings for ChatGPT Business or Enterprise, in order, with owner and a done check. Checked against OpenAI's documentation on 28 November 2026.
 
 1. **Migrate the GPTs** · IT lead · before 11 December 2026
 

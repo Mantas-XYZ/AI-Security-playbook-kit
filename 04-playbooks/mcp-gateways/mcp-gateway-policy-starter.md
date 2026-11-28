@@ -1,6 +1,6 @@
 # MCP gateway policy starter
 
-> From *Secure AI at Work*, Chapter 14. The rules for putting MCP servers behind a registry, the clients' own allowlists and, when you need one, a gateway. Each step has an owner, a stage and a done check. Checked against vendor documentation and the MCP specification on 28 November 2026.
+> From *Secure AI at Work*, Chapter 15. The rules for putting MCP servers behind a registry, the clients' own allowlists and, when you need one, a gateway. Each step has an owner, a stage and a done check. Checked against vendor documentation and the MCP specification on 28 November 2026.
 
 ## Scope
 

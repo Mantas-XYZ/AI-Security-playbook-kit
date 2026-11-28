@@ -1,6 +1,6 @@
 # AI factory workspace request and promotion checklist
 
-> From *Secure AI at Work*, Chapter 17. Request a sandboxed workspace, and take a result from the factory to production.
+> From *Secure AI at Work*, Chapter 9. Request a sandboxed workspace, and take a result from the factory to production.
 
 **Workspace request.** Builder \_\_\_ · team \_\_\_ · owner \_\_\_ · idea in one sentence \_\_\_ · tier: factory / cloud environment / isolated machine · data products, purpose and retention \_\_\_ · budget per month \_\_\_ · builder training done: yes / no · inventory entry made: yes / no · review date \_\_\_
 

@@ -1,6 +1,6 @@
 # Threat-model starter for an app on a model API
 
-> From *Secure AI at Work*, Chapter 15. A one-hour exercise for the builder, the platform lead and the security lead before the launch review. Fill in each part; anything marked "not covered" becomes a condition of launch or an accepted risk with an owner.
+> From *Secure AI at Work*, Chapter 16. A one-hour exercise for the builder, the platform lead and the security lead before the launch review. Fill in each part; anything marked "not covered" becomes a condition of launch or an accepted risk with an owner.
 
 ## 1. Describe the app in five lines
 
