@@ -1,6 +1,6 @@
 # Claude hardening checklist
 
-> From *Secure AI at Work*, Chapter 9. The organisation settings to make, in order, before anyone is invited. Checked against Anthropic's documentation on 28 November 2026; check the current documentation before you change a production organisation.
+> From *Secure AI at Work*, Chapter 10. The organisation settings to make, in order, before anyone is invited. Checked against Anthropic's documentation on 28 November 2026; check the current documentation before you change a production organisation.
 
 **Organisation settings, in this order.**
 

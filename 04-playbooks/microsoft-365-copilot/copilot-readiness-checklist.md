@@ -1,6 +1,6 @@
 # Copilot readiness checklist
 
-> From *Secure AI at Work*, Chapter 10. What to finish before Microsoft 365 Copilot licences go out, and the gates for widening the pilot. Checked against Microsoft's documentation on 28 November 2026.
+> From *Secure AI at Work*, Chapter 11. What to finish before Microsoft 365 Copilot licences go out, and the gates for widening the pilot. Checked against Microsoft's documentation on 28 November 2026.
 
 **Week 0.**
 
