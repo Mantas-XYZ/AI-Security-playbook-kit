@@ -42,6 +42,7 @@ Take them, fill the blanks (`___`), and adapt them to your company.
 
 | Template | What it is for | Explained in |
 |---|---|---|
+| [Harness evaluation questions](04-playbooks/harness-evaluation-questions.md) | Ten questions to ask about any coding agent or agent platform in intake. | Chapter 9 |
 | [Claude hardening checklist](04-playbooks/claude/claude-hardening-checklist.md) | Organisation settings for Claude Team or Enterprise, in order, with owner and a done check. | Chapter 10 |
 | [Claude Code managed settings](04-playbooks/claude/managed-settings.json) | A starting policy for Claude Code on macOS and Linux; read the [notes](04-playbooks/claude/README.md) first. | Chapter 10 |
 | [Copilot readiness checklist](04-playbooks/microsoft-365-copilot/copilot-readiness-checklist.md) | What to finish before Microsoft 365 Copilot licences go out, and the pilot gates. | Chapter 11 |
