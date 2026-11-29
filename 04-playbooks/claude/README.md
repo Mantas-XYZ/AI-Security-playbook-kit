@@ -9,14 +9,20 @@
 
 - **Replace the placeholders** with your registries, code host and organisation ID.
 - **Plugins.** The empty `strictKnownMarketplaces` blocks every plugin until you approve a marketplace and add it.
-- **Windows.** Native Windows can't run the sandbox, so Claude Code won't start there. Move those developers to WSL2 or a cloud environment first.
+- **Windows.** Native Windows can't run the sandbox, so with `failIfUnavailable` Claude Code won't start there. Move those developers to WSL2 or a cloud environment first.
 - **Pipelines.** `forceLoginOrgUUID` blocks sessions that use `ANTHROPIC_API_KEY`, so CI runners need their own settings.
 - **Pilot first.** Run it on one developer's machine for a day. After the pilot, add `"allowManagedPermissionRulesOnly": true` with a managed `allow` list for the commands teams need.
 
-Put the file where device management deploys it:
+## Where device management puts the policy
 
-| System | Path |
-|---|---|
-| macOS | `/Library/Application Support/ClaudeCode/managed-settings.json` |
-| Linux and WSL | `/etc/claude-code/managed-settings.json` (on WSL users can write this folder, so treat WSL as unmanaged) |
-| Windows | `C:\\Program Files\\ClaudeCode\\managed-settings.json` |
+Use device management for company laptops. Console-delivered settings are a client-side control that a user on an unmanaged machine can get around; use them for machines you don't manage, with `forceRemoteSettingsRefresh: true`.
+
+| System | Managed settings file | Policy key or profile |
+|---|---|---|
+| macOS | `/Library/Application Support/ClaudeCode/managed-settings.json` | Profile domain `com.anthropic.claudecode` |
+| Linux and WSL | `/etc/claude-code/managed-settings.json` | none |
+| Windows | `C:\Program Files\ClaudeCode\managed-settings.json` | `HKLM\SOFTWARE\Policies\ClaudeCode` |
+
+- On WSL, `/etc/claude-code` can be written by the user, so treat WSL machines as unmanaged.
+- On macOS and Windows, prefer the profile domain or the machine-wide key: both need admin rights to change, unlike the per-user Windows key.
+- File paths: Claude Code managed-settings guide. Profile domain and registry key: Claude Code admin setup guide.

@@ -26,7 +26,7 @@
 
 5. **Close the network** · Security lead
 
-   - `Allow network egress` off; the combined experience kept disabled until steps 1 to 7 are done.
+   - `Allow network egress` off; on Team, the combined experience's `Allow "Skip all approvals" mode` and `Allow "Always allow" for connector tools` off.
    - **Done when** the capabilities page shows off.
 
 6. **Keep sharing inside** · Security lead
@@ -36,10 +36,15 @@
 
 7. **Keep the records** · Security lead · Enterprise
 
-   - Retention period set; audit log exported monthly; Compliance API on if needed.
+   - Retention period set; audit log exported at least weekly; Compliance API on if needed.
    - **Done when** the first export is in the log store.
 
 8. **Cap the spend** · Finance and IT
 
    - A limit for the organisation on Team, or for each group on Enterprise.
    - **Done when** the limits match the pilot estimate.
+
+9. **Deploy the Claude Code policy** · IT
+
+   - The managed-settings baseline ([managed-settings.json](managed-settings.json)) through device management, with your registries, code host and organisation ID in place of the placeholders.
+   - **Done when** it has run on one developer's machine for a day, and Windows developers and CI runners have their own route.
