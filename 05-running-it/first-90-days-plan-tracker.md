@@ -19,8 +19,8 @@ Company \_\_\_ · AI owner \_\_\_ · security lead \_\_\_ · IT lead \_\_\_ · p
 2. **Budget.** *Always.* Budget approved for pilot seats and for a plan tier that includes single sign-on, SCIM and audit log export.
    - Owner: AI owner · Effort: SL 2 h, IT 2 h · Due: day 7 · Done when: the budget line and the plan tier are approved in writing.
    - No plan with single sign-on in budget? Either approve the plan with a named upgrade date and keep it to public and internal data until then, or pick another product.
-3. **Contract and data protection checked.** *Always.* Procurement and the legal and data protection review of the likely contract start now; they often take longer than the settings.
-   - Owner: privacy and legal · Effort: SL 3 h, IT 1 h · Due: started day 7, signed by day 30 · Done when: contract and data processing terms are signed, no training on your content, retention and data location recorded.
+3. **Contract and data protection checked.** *Always.* Procurement and the legal and data protection review of the likely contract start now, together with any works council consultation; they usually take longer than the settings and set the pilot's start date. If they slip, do not start a team on trial terms: use the weeks for the clean-up and the training content.
+   - Owner: privacy and legal · Effort: SL 3 h, IT 1 h · Due: started day 7, signed before go-live (plan for about six weeks) · Done when: contract and data processing terms are signed, no training on your content, retention and data location recorded.
 4. **Request route.** *Always.* A shared mailbox or simple form for AI requests, and a named person who answers within a few working days. It stays the route to yes until intake opens in month two.
    - Owner: security lead · Effort: SL 2 h, IT 1 h · Due: day 7 · Done when: the route is on the intranet and a test request has been answered.
 
@@ -46,7 +46,7 @@ Company \_\_\_ · AI owner \_\_\_ · security lead \_\_\_ · IT lead \_\_\_ · p
     - Owner: AI owner · Effort: SL 2 h · Due: day 40 · Done when: the message has gone to all staff.
 12. **Base training content ready.** *Menu (in the EU, keep at least a recorded base briefing).* Short base course for everyone before access; approver and builder layers planned.
     - Owner: security lead (written with HR) · Effort: SL 8 h · Due: day 40 · Done when: the course exists and the training record template is ready.
-13. **Intake.** *Menu.* Request form with a fast lane and an exception route open; it takes over from the request route.
+13. **Intake.** *Menu (the minimum path keeps the request route).* Request form with a fast lane and an exception route open; it takes over from the request route.
     - Owner: security lead · Effort: SL 6 h, IT 4 h · Due: day 45 · Done when: a test request is answered within the fast-lane time.
 14. **Pilot.** *Always (reduced version: one wave behind the baseline gate).* 20 to 50 users from teams whose files are clean, plus IT, security and one development team; licences through one group; one champion per team with an hour a week; base training done and recorded.
     - Owner: AI owner · Effort: SL 12 h, IT 8 h (including weekly gate checks) · Due: day 45 · Done when: the pilot group exists, users are briefed, and the training record lists names and dates.
@@ -69,10 +69,21 @@ Company \_\_\_ · AI owner \_\_\_ · security lead \_\_\_ · IT lead \_\_\_ · p
 
 ## Metrics and their baselines
 
-- **Value:** active users against licences; use cases live; time saved (survey estimate). Baseline: the pilot start.
-- **Risk:** share of AI use on approved tools and share of tools behind sign-on with logs exported (baseline: day-30 inventory); incidents and near misses (from day 1); exceptions past their end date (from intake).
-- **Speed:** days from request to decision (from the first request); minutes to revoke a connector (from the first drill).
-- **Approved-tool share, measured the same way each month:** of all sign-ins to AI tools in the identity provider, or all web proxy hits to AI sites, the share that goes to approved tools. Name the source on the page.
+The book's metric set (chapter 18). The four marked "board" go on the day-90 page. Targets are the book's starting values.
+
+| Metric | Source | Baseline from | Starting target |
+|---|---|---|---|
+| Active users against licences (value, board) | Admin console | Pilot start | 60% weekly, as at the gate |
+| Use cases live | Inventory | Pilot start | Rising each quarter |
+| Time people say they save (value, estimate) | Short user survey | Pilot start | Reported, marked as an estimate |
+| Share of AI use on approved tools (risk, board) | AI sign-ins or proxy hits | Day-30 inventory | Rising each month |
+| Tools behind sign-on with logs exported (risk) | Identity provider, log store | Day-30 inventory | All approved tools |
+| Incidents and near misses (risk, board) | Incident log | Day 1 | Each one reviewed, with an owner |
+| Exceptions past their end date (risk) | Exception register | Intake opens | None |
+| Days from request to decision (speed, board) | Request route, intake | First request | Fast lane within two working days |
+| Minutes to revoke a connector (speed) | Drill record | First drill | 30 minutes in working hours |
+
+**Approved-tool share, measured the same way each month:** of all sign-ins to AI tools in the identity provider, or all web proxy hits to AI sites, the share that goes to approved tools. Name the source on the page.
 
 ## After day 90: year-one plan (move each step when its trigger appears)
 
@@ -80,9 +91,9 @@ Company \_\_\_ · AI owner \_\_\_ · security lead \_\_\_ · IT lead \_\_\_ · p
 |---|---|---|---|
 | Agents | First agent request with a named use owner, once the baseline holds and the pilot has widened | Agent's use owner (security lead sets the stage) | One read-only agent at stage 1 in a product you already approved; kill switch tested before it writes; stage 2 on evidence |
 | Gateways | More than about five MCP servers or the first agent that writes (MCP gateway); a second app calling model APIs (AI gateway) | IT lead | Client allowlists and a registry in a spreadsheet until the trigger |
-| AI factory and custom apps | A builder whose idea needs company data sources a cloud development environment on test data cannot give | AI factory owner in IT (AI owner accountable) | A workspace in the agent or low-code platform you already license as the first factory; results reach production only through IT |
+| AI factory and custom apps | A builder whose idea needs company data sources a cloud development environment on test data cannot give | AI factory owner in IT (AI owner accountable) | A workspace in the agent or low-code platform you already license as the first factory, a folder of test data and a person who decides what may connect; it can open once the baseline holds, often before day 90; results reach production only through IT |
 | Evaluation | The first app you build, or the first agent that reads untrusted content | The app or agent owner | A scripted test set with injection attempts, run by the app's owner on every change; an outside test priced into the launch budget of anything customer-facing; yearly incident exercise and policy review |
 
-Builders who cannot wait for the factory: in month one, give them a cloud development environment or a vendor-hosted agent environment working on a test copy of the data, with no live customer records.
+Builders who cannot wait for the factory: in month one, give them a cloud development environment or a vendor-hosted agent environment working on a masked test copy of the data, with no live customer records, and move the work into the factory when it opens.
 
 Framework: align to one in year one (ISO/IEC 42001 if you hold or plan ISO 27001 or sell to larger European companies, the NIST AI RMF if not), and decide on certification when customers or tenders require it.
