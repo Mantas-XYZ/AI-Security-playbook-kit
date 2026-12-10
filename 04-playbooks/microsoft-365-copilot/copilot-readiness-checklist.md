@@ -1,6 +1,6 @@
 # Microsoft 365 Copilot readiness checklist
 
-> From *Secure AI at Work*, Chapter 12. The clean-up and tenant settings before Copilot licences go beyond one IT account, in order, with owner and a done check. Checked against Microsoft's documentation on 28 November 2026.
+> From *Secure AI at Work*, Chapter 12. The clean-up and tenant settings before Copilot licences go beyond one IT account, in order, with owner and a done check. Checked against Microsoft's documentation on 9 December 2026.
 
 1. **Unlock the clean-up tools** · IT lead · week 0
 

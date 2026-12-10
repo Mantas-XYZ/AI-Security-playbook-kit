@@ -1,16 +1,16 @@
 # ChatGPT hardening checklist
 
-> From *Secure AI at Work*, Chapter 13. Workspace settings for ChatGPT Business or Enterprise, in order, with owner and a done check. Checked against OpenAI's documentation on 28 November 2026.
+> From *Secure AI at Work*, Chapter 13. Workspace settings for ChatGPT Business or Enterprise, in order, with owner and a done check. Checked against OpenAI's documentation on 10 December 2026.
 
 1. **Audit the workspace** · IT lead
 
    - List connected apps, shared links, shared GPTs and plugins, saved memories and admins.
    - **Done when** the audit list is filed.
 
-2. **Finish the GPT migration** · IT lead
+2. **Own the plugins that replace GPTs** · IT lead
 
-   - Pull the inventory, migrate the GPTs in use, rebuild custom actions as vetted apps, give every plugin an owner.
-   - **Done when** every active GPT is migrated or retired and every plugin has an owner.
+   - List the GPTs people relied on, migrate any that still run, rebuild custom actions as vetted apps, give every plugin an owner.
+   - **Done when** every plugin has an owner and no team still depends on a GPT.
 
 3. **Require SSO** · IT lead
 
@@ -32,9 +32,9 @@
    - Vetted apps only, read actions, approval on Always ask, restricted drives blocked.
    - **Done when** every enabled app has an intake record.
 
-7. **Keep GPTs and plugins inside** · IT lead
+7. **Keep plugins and any remaining GPTs inside** · IT lead
 
-   - Sharing within the workspace, third-party GPTs owner-approved, action domains listed, plugin publishing for builders only.
+   - Plugin sharing and publishing for builders only; where GPTs remain, sharing within the workspace, third-party GPTs owner-approved, action domains listed.
    - **Done when** the sharing settings match.
 
 8. **Pilot Work, agents and Codex** · Security lead

@@ -35,7 +35,7 @@ Until a gateway exists, a server that reaches company systems is approved only a
 2. **Set the client allowlists** · IT lead · Base
 
    - In each AI product, set the allowlist to the registry, with managed-only enforcement where the product offers it.
-   - Claude: connector permissions `Needs approval` for write tools, `Blocked` for tools not needed. Claude Code: `allowedMcpServers` with `allowManagedMcpServersOnly` (server-managed settings need Team or Enterprise). ChatGPT: approved custom MCP servers, republished only after review (full MCP needs Business, Enterprise or Edu). Microsoft 365: `Agent and plugin access` with external MCP servers on request. GitHub Copilot: the URL allowlist in `managed-settings.json`, with IDEs and the CLI at a version that enforces it; don't rely on the preview registry policy, which matches names only and can be bypassed by editing configuration files.
+   - Claude: connector permissions `Always ask` (formerly `Needs approval`) for write tools, `Blocked` for tools not needed. Claude Code: `allowedMcpServers` with `allowManagedMcpServersOnly` (server-managed settings need Team or Enterprise). ChatGPT: approved custom MCP servers, republished only after review (full MCP needs Business, Enterprise or Edu). Microsoft 365: `Agent and plugin access` with external MCP servers on request. GitHub Copilot: the URL allowlist in `managed-settings.json`, with IDEs and the CLI at a version that enforces it; don't rely on the preview registry policy, which matches names only and can be bypassed by editing configuration files.
    - GitHub Copilot in the cloud enforces neither method, so cloud agents don't yet pass this check.
    - **Done when** a test user can't add an unlisted server in any client.
 
@@ -63,7 +63,7 @@ Until a gateway exists, a server that reaches company systems is approved only a
 6. **Watch for change** · IT lead · Base, with a gateway or a script
 
    - A daily job sends each server a `tools/list` request, hashes the tool names and descriptions, and compares the result with the registry entry. A change takes the server off the production list and back to intake.
-   - ChatGPT keeps an approved server's tool snapshot until an admin republishes it; review before you republish.
+   - Unless `Use dynamic tools` is on, ChatGPT keeps an approved server's tool snapshot until an admin republishes it; review before you republish.
    - For a vendor's remote server, also follow the vendor's change notices and keep a kill switch that takes the server off the list in minutes.
    - **Done when** a planted change triggers the alert.
 
