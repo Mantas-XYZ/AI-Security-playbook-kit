@@ -71,6 +71,7 @@ Take them, fill the blanks (`___`), and adapt them to your company.
 |---|---|---|
 | [AI factory workspace request and promotion checklist](05-running-it/ai-factory-workspace-and-promotion.md) | Request a sandboxed workspace, and take a result from the factory to production. | Chapter 9 |
 | [First 90 days plan tracker](05-running-it/first-90-days-plan-tracker.md) | The 90-day plan with owners, effort and gates. | Chapter 18 |
+| [AI metrics](05-running-it/ai-metrics.md) | Twenty metrics with source, baseline and starting target; the first eight are in the book. | Chapter 18 |
 | [Day-90 board update](05-running-it/day-90-board-update.md) | A one-page update for the board at day 90. | Chapter 18 |
 
 ## Settings and product names change
