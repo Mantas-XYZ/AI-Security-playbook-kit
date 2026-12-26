@@ -13,4 +13,4 @@
 9. **Who owns it, and how many people will use it?**
 10. **When do you need it, and what happens if the answer is "not yet"?**
 
-*Fast lane if: the tool is approved or holds no confidential or personal data (2, 4), and the answers to 5 and 6 are no and to 7 is "only you" or "colleagues". Otherwise standard review.*
+*Fast lane if all of these hold: the data in 4 is allowed for that tool, or public or internal if the tool is new; it includes no special categories, and no personal data without a completed privacy check; 5 and 6 are no; 7 is "only you" or "colleagues"; and 8 adds no new connection. Otherwise standard review.*

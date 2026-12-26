@@ -23,8 +23,8 @@
 
 4. **How long do you keep prompts, files, outputs and logs, and can an admin delete them?**
 
-   - Accept: 30 days or less, with admin deletion.
-   - Push back or refuse: kept indefinitely, or deleted only when the contract ends.
+   - Accept: a period our admin sets to match our records policy, with deletion within 30 days after it.
+   - Push back or refuse: kept indefinitely with no setting, or deleted only when the contract ends.
 
 5. **Where is the data stored, and which sub-processors and model providers receive it?**
 

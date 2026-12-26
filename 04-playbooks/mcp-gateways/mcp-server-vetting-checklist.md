@@ -17,7 +17,7 @@
    - Read every tool description in full, including parameters. Look for instructions to the model, references to other tools, files or keys, and anything the description doesn't need.
    - Mark the tools that write, send, delete or pay.
    - Remove the tools the use doesn't need.
-   - Record a hash of the tool names and descriptions the server returns to a `tools/list` request.
+   - Record a hash of the full tool definitions (name, title, description, input and output schema, annotations) the server returns to a `tools/list` request.
    - **Done when** the allowed tools and the hash are in the registry entry.
 
 3. **Sign-in and tokens** · IT lead

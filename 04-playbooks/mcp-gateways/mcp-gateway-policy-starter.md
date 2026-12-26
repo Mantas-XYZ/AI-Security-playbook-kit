@@ -62,7 +62,7 @@ Until a gateway exists, a server that reaches company systems is approved only a
 
 6. **Watch for change** · IT lead · Base, with a gateway or a script
 
-   - A daily job sends each server a `tools/list` request, hashes the tool names and descriptions, and compares the result with the registry entry. A change takes the server off the production list and back to intake.
+   - A daily job sends each server a `tools/list` request, hashes each tool's full definition (name, title, description, input and output schema, annotations), and compares the result with the registry entry. A change takes the server off the production list and back to intake.
    - Unless `Use dynamic tools` is on, ChatGPT keeps an approved server's tool snapshot until an admin republishes it; review before you republish.
    - For a vendor's remote server, also follow the vendor's change notices and keep a kill switch that takes the server off the list in minutes.
    - **Done when** a planted change triggers the alert.

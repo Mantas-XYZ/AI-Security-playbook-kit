@@ -34,7 +34,8 @@ Uses banned by law or by this policy are refused with a reason.
 **5. Data.**
 Public and internal information may be used in any approved AI tool.
 Confidential company and customer information only in tools marked "confidential" on the approved list.
-Personal data of customers or staff only after a privacy check, and special categories (such as health data) only with the data protection officer's approval.
+Personal data of customers or staff only after a privacy check.
+Special categories (such as health data) only after a data protection impact assessment, with the advice of the data protection officer where we have one, and the AI owner's written approval.
 Passwords, keys and other secrets never go into an AI tool.
 
 **6. Risk and impact.**
