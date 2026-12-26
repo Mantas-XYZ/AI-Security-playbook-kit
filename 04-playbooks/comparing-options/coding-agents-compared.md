@@ -1,6 +1,6 @@
 # Coding agents compared
 
-Companion to chapter 17 of *Secure AI at Work*, which prints the settings that matter most and explains the thinking. Checked against the vendors' documentation on 28 November 2026; check again before you change a production tenant.
+Companion to chapter 17 of *Secure AI at Work*, which explains how to use this comparison. Checked against the vendors' documentation on 28 November 2026; check again before you decide.
 
 "Not covered here" means the book did not check that point, so ask the vendor.
 

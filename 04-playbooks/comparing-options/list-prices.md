@@ -1,8 +1,8 @@
 # List prices of AI assistants
 
-Companion to chapter 17 of *Secure AI at Work*, which prints the settings that matter most and explains the thinking. Checked against the vendors' documentation on 28 November 2026; check again before you change a production tenant.
+Companion to chapter 17 of *Secure AI at Work*, which explains how to use this comparison. Checked against the vendors' documentation on 28 November 2026; check again before you decide.
 
-Prices change often and differ by country and volume. Sources: [source 1](https://claude.com/pricing), [source 2](https://help.openai.com/en/articles/8792828-chatgpt-business-overview), [source 3](https://help.openai.com/en/articles/8542115-chatgpt-business-general-faq), [source 4](https://chatgpt.com/pricing), [source 5](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing), [source 6](https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options), [source 7](https://www.microsoft.com/en-us/copilot/pricing/enterprise.
+Prices change often and differ by country and volume. Sources: [source 1](https://claude.com/pricing), [source 2](https://help.openai.com/en/articles/8792828-chatgpt-business-overview), [source 3](https://help.openai.com/en/articles/8542115-chatgpt-business-general-faq), [source 4](https://chatgpt.com/pricing), [source 5](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing), [source 6](https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options), [source 7](https://www.microsoft.com/en-us/copilot/pricing/enterprise).
 
 ## Published list prices, in US dollars
 

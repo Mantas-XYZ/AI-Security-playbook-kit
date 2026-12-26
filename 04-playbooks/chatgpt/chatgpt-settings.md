@@ -27,6 +27,12 @@ Companion to chapter 13 of *Secure AI at Work*, which prints the settings that m
 | 5 | Manage domains, and the verified-domain restriction through Support (Enterprise) | Product setting | Your domains only | Left open, work accounts can be connected from personal workspaces, where your settings don't apply; existing connections aren't automatically disconnected when you add the restriction ([source](https://help.openai.com/en/articles/11509118-admin-controls-security-and-compliance-for-plugins-and-apps)). |
 | 6 | `Create plugins with MCPs` | Product setting | Admins and Owners; on Enterprise a custom role for builders | Granted widely, anyone can connect an unverified custom app to company data ([source](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)). |
 
+## Sharing
+
+| Setting | Layer | Recommended | Why |
+|---|---|---|---|
+| `Share chats and scheduled tasks in the workspace` (Enterprise) | Product setting | Off, unless teams need workspace links | A link opens for every member and never expires ([source](https://help.openai.com/en/articles/7925741-chatgpt-shared-links-faq)). |
+
 ## Work and Workspace Agents
 
 | Setting | Layer | Recommended | Why |
