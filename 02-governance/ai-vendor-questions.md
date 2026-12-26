@@ -45,7 +45,7 @@
 
 8. **How fast do you tell us about an incident affecting our data?**
 
-   - Accept: within 72 hours.
+   - Accept: without undue delay and at most 48 hours; shorter where a sector rule gives you less time.
    - Push back or refuse: no commitment.
 
 9. **How do you tell us when terms change, and can we leave?**

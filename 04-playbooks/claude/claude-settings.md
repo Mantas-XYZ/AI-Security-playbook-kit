@@ -1,6 +1,6 @@
 # Claude and Claude Code: all settings
 
-Companion to chapter 11 of *Secure AI at Work*, which prints the settings that matter most and explains the thinking. Checked against the vendors' documentation on 9 December 2026; check again before you change a production tenant.
+Companion to chapter 11 of *Secure AI at Work*, which prints the settings that matter most and explains the thinking. Checked against the vendors' documentation on 9 December 2026, browser and WSL settings on 26 December 2026; check again before you change a production tenant.
 
 **Layer** says where a control is enforced. *Product setting*: an admin sets it in the console. *Harness*: a rule the agent itself applies, only as strong as the setting that delivers it. *Outside the product*: your identity provider, proxy, device management or log store enforces it.
 
@@ -34,6 +34,9 @@ Companion to chapter 11 of *Secure AI at Work*, which prints the settings that m
 | Code execution and file creation | Product setting | On | Files, charts and artifacts stop working without it ([source](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans)), and the combined experience on Team needs it ([source](https://support.claude.com/en/articles/18342806-set-up-and-manage-the-new-unified-claude-experience-for-your-team-organization)). |
 | `Allow network egress` | Product setting | Off at first; then package managers plus listed domains | At a wider level, code in the sandbox can send data to any allowed host, Anthropic's API included ([source](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude)). |
 | `Allow "Skip all approvals" mode` and `Allow "Always allow" for connector tools` (combined experience) | Harness | Off | These let users tell Claude to stop asking before connector tools make changes, or skip approvals in scheduled tasks and the browser ([source](https://support.claude.com/en/articles/18342806-set-up-and-manage-the-new-unified-claude-experience-for-your-team-organization)). |
+| Scheduled tasks | Product setting | Off for the organisation until a pilot | With the switch off, no scheduled task runs in the cloud; "Always allow" limits do not cover scheduled tasks, so set risky connector tools to Always ask or Blocked ([source](https://support.claude.com/en/articles/18342806)) |
+| `Claude in Chrome` (browser extension) | Product setting | Off until a pilot; then `Default for all sites` on `Block all sites`, with an allowlist of the sites the pilot needs. Block the extension in the managed browser too | It is on by default on Team and Enterprise (HIPAA organisations excepted) once a user installs it, and works inside the user's signed-in sessions ([source](https://support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls)). |
+| Built-in browser of Claude Desktop | Product setting | Off until the same pilot | It starts switched on for Enterprise ([source](https://support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls)). |
 
 ## Sharing: projects, chats and artifacts
 
@@ -63,6 +66,7 @@ Companion to chapter 11 of *Secure AI at Work*, which prints the settings that m
 | `forceLoginOrgUUID` | Product setting | Your organisation's ID | Otherwise developers can sign in to a personal or other claude.ai organisation on a company laptop. It also blocks sessions that authenticate with an API key or token from the environment, so pipelines that use `ANTHROPIC_API_KEY` need their own settings ([source](https://code.claude.com/docs/en/admin-setup)). |
 | `allowManagedPermissionRulesOnly` and the other `allowManaged…Only` settings | Product setting | `true` after the pilot | Until then, developers and projects can add their own allow rules and extensions to yours ([source](https://code.claude.com/docs/en/managed-settings)). |
 | Policy source on macOS and Windows | Outside the product | The macOS profile domain or the machine-wide Windows key | The user can change the per-user Windows key; the machine-wide key and the profile need admin rights ([source](https://code.claude.com/docs/en/admin-setup)). |
+| `wslInheritsWindowsSettings` (in the admin-only Windows policy) | Product setting | `true` where developers use WSL | The Linux settings folder in WSL can be written by the user; this brings the Windows policy into WSL ([source](https://code.claude.com/docs/en/admin-setup)). |
 
 ## Claude Code: permissions and automatic review
 

@@ -12,6 +12,8 @@ Take them, fill the blanks (`___`), and adapt them to your company.
 3. Fill the blanks and delete the options that don't apply (`on / off`, `A / B / C`).
 4. Give each filled-in copy an owner and a review date.
 
+The sources behind the book, chapter by chapter, are in [SOURCES.md](SOURCES.md).
+
 ## Part I · The thinking
 
 | Template | What it is for | Explained in |

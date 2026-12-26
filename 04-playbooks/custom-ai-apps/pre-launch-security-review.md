@@ -47,7 +47,7 @@
    - Small-team default: the index holds only sources every user of the app may already read, or there is one index per group.
    - Per-user filtering in the vector query is used only where the connector copies source permissions and keeps them in sync.
    - The guardrail's document check runs over content as it is indexed.
-   - Retrieval logs go to write-once storage (for example object lock); the vector database is protected like the source documents.
+   - Retrieval logs go to write-once storage (for example object lock), locked no longer than the retention period in the DPIA; the vector database is protected like the source documents.
    - **Done when** a test user can't retrieve a document they can't open in the source system.
 
 7. **Tools and actions** · Builder

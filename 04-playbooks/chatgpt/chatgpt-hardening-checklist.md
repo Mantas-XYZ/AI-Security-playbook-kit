@@ -9,7 +9,7 @@
 
 2. **Own the plugins that replace GPTs** · IT lead
 
-   - List the GPTs people relied on, migrate any that still run, rebuild custom actions as vetted apps, give every plugin an owner.
+   - List the GPTs people relied on. On Enterprise, an admin can still migrate them through the ChatGPT Admin plugin until 28 February 2027, even after they stopped opening. Rebuild custom actions as vetted apps and give every plugin an owner.
    - **Done when** every plugin has an owner and no team still depends on a GPT.
 
 3. **Require SSO** · IT lead
