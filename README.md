@@ -48,14 +48,22 @@ Take them, fill the blanks (`___`), and adapt them to your company.
 | [Harness evaluation questions](04-playbooks/harness-evaluation-questions.md) | Ten questions to ask about any coding agent or agent platform in intake. | Chapter 10 |
 | [Claude hardening checklist](04-playbooks/claude/claude-hardening-checklist.md) | Organisation settings for Claude Team or Enterprise, in order, with owner and a done check. | Chapter 11 |
 | [Claude Code managed settings](04-playbooks/claude/managed-settings.json) | A starting policy for Claude Code on macOS and Linux; read the [notes](04-playbooks/claude/README.md) first. | Chapter 11 |
+| [Claude settings](04-playbooks/claude/claude-settings.md) | Every setting the playbook checked, with layer, recommended value, reason and source. | Chapter 11 |
 | [Copilot readiness checklist](04-playbooks/microsoft-365-copilot/copilot-readiness-checklist.md) | What to finish before Microsoft 365 Copilot licences go out, and the pilot gates. | Chapter 12 |
+| [Copilot settings](04-playbooks/microsoft-365-copilot/copilot-settings.md) | The same for Microsoft 365 Copilot and GitHub Copilot's cloud agent. | Chapter 12 |
 | [ChatGPT hardening checklist](04-playbooks/chatgpt/chatgpt-hardening-checklist.md) | Workspace settings for ChatGPT Business or Enterprise, with owner and done check. | Chapter 13 |
+| [ChatGPT settings](04-playbooks/chatgpt/chatgpt-settings.md) | The same for ChatGPT and Codex. | Chapter 13 |
 | [Open-weight model intake checklist](04-playbooks/open-weight-models/open-weight-model-intake-checklist.md) | Admit an open-weight model: licence, provenance, file format, scan and evaluation. | Chapter 14 |
+| [Open-weight model settings](04-playbooks/open-weight-models/open-weight-settings.md) | Loading rules, a local runtime and a self-hosted server. | Chapter 14 |
 | [MCP server vetting checklist](04-playbooks/mcp-gateways/mcp-server-vetting-checklist.md) | Vet an MCP server before it goes on the approved list. | Chapter 15 |
 | [MCP gateway policy starter](04-playbooks/mcp-gateways/mcp-gateway-policy-starter.md) | A starting policy for the registry, sign-in, tool filtering and logs. | Chapter 15 |
+| [MCP gateways compared](04-playbooks/mcp-gateways/mcp-gateways-compared.md) | Seven gateways: what each does, its main gap and what to set first. | Chapter 15 |
 | [Pre-launch security review](04-playbooks/custom-ai-apps/pre-launch-security-review.md) | The checks an app on a model API passes before launch. | Chapter 16 |
 | [Threat-model starter](04-playbooks/custom-ai-apps/threat-model-starter.md) | Questions to threat-model an app on a model API. | Chapter 16 |
+| [Model platform settings](04-playbooks/custom-ai-apps/model-platform-settings.md) | Retention, identity, logging, region and guardrails on five model platforms. | Chapter 16 |
 | [Product evaluation scorecard and exit plan](04-playbooks/comparing-options/product-evaluation-scorecard.md) | Score candidate AI products on the same criteria, and plan the exit. | Chapter 17 |
+| [Coding agents compared](04-playbooks/comparing-options/coding-agents-compared.md) | Claude Code, GitHub Copilot's coding agent and Codex on six questions. | Chapter 17 |
+| [List prices](04-playbooks/comparing-options/list-prices.md) | Published seat prices, minimums and terms, with the check date. | Chapter 17 |
 
 ## Part V · Running it
 
