@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "disableBypassPermissionsMode": "disable",
+    "deny": ["Read(./.env)", "Read(./.env.*)", "Read(~/.ssh/**)", "Read(~/.aws/**)"]
+  },
+  "allowManagedHooksOnly": true,
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "network": {
+      "allowedDomains": ["registry.npmjs.org", "pypi.org", "github.com"],
+      "allowManagedDomainsOnly": true
+    }
+  },
+  "strictKnownMarketplaces": [],
+  "forceLoginOrgUUID": "your-organisation-id"
+}
